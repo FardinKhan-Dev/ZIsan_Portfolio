@@ -1,4 +1,3 @@
-
 "use client"
 
 import { useState, useEffect } from "react"
@@ -68,6 +67,7 @@ export function Navbar() {
 
         {/* Mobile Toggle */}
         <button
+          suppressHydrationWarning
           className={cn("md:hidden p-2 rounded-lg transition-colors", isScrolled ? "text-black hover:bg-black/5" : "text-white hover:bg-white/10")}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
@@ -83,6 +83,7 @@ export function Navbar() {
         )}
       >
         <button 
+          suppressHydrationWarning
           className="absolute top-6 right-6 p-2 text-black"
           onClick={() => setMobileMenuOpen(false)}
         >

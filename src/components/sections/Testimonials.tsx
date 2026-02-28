@@ -1,4 +1,3 @@
-
 "use client"
 
 import { useEffect, useState } from "react"
@@ -75,8 +74,9 @@ export function Testimonials() {
                 key={idx}
                 onClick={() => setActive(idx)}
                 className={cn(
-                  "w-2 h-2 rounded-full transition-all duration-300 clickable",
-                  idx === active ? "bg-primary w-8" : "bg-primary/20"
+                  "h-2 rounded-full transition-all duration-300 clickable",
+                  idx === active ? "bg-primary w-8" : "bg-primary/20",
+                  "w-2" // Base width for non-active
                 )}
               />
             ))}
