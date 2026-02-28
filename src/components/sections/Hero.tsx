@@ -13,7 +13,7 @@ export function Hero() {
   const ctaBg = PlaceHolderImages.find(img => img.id === 'cta-bg')
 
   return (
-    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 lg:pb-0 overflow-visible">
+    <section id="home" className="relative bg-black flex flex-col overflow-hidden">
       {/* Background Layer */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {heroBg?.imageUrl && (
@@ -25,10 +25,10 @@ export function Hero() {
             priority
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black" />
       </div>
 
-      <div className="container relative z-10 px-6 md:px-8 mx-auto flex-grow flex flex-col justify-center">
+      <div className="container relative z-10 px-6 md:px-8 mx-auto flex flex-col min-h-[85vh] justify-center pt-32 pb-20">
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           
           {/* Left: Headline & Scope */}
@@ -108,8 +108,8 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Vision Card - "Floating" effect with overlap */}
-      <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0 reveal-up stagger-2">
+      {/* Vision Card - Now positioned naturally after the hero grid content */}
+      <div className="relative z-20 px-4 md:px-6 pb-24 reveal-up stagger-2">
         <div className="container mx-auto">
           <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center border border-black/5">
             
@@ -144,7 +144,7 @@ export function Hero() {
             </div>
 
             <div className="lg:col-span-5 h-full">
-              <div className="bg-black rounded-[2rem] md:rounded-[3rem] p-8 md:p-10 relative overflow-hidden h-full min-h-[200px] flex flex-col justify-center group">
+              <div className="bg-black rounded-[2rem] md:rounded-[3rem] p-8 md:p-10 relative overflow-hidden h-full min-h-[250px] flex flex-col justify-center group">
                 {ctaBg?.imageUrl && (
                   <Image
                     src={ctaBg.imageUrl}
