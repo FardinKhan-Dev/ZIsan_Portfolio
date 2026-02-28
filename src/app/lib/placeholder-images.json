@@ -8,6 +8,12 @@
       "imageHint": "luxury minimalist apartment"
     },
     {
+      "id": "designer-photo",
+      "description": "Professional portrait of Mirza Zisan",
+      "imageUrl": "https://picsum.photos/seed/designer-portrait/800/1000",
+      "imageHint": "professional man portrait"
+    },
+    {
       "id": "project-1",
       "description": "Featured interior design project",
       "imageUrl": "https://picsum.photos/seed/featured-interior/800/1000",
