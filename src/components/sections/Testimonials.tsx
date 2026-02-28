@@ -71,6 +71,7 @@ export function Testimonials() {
           <div className="absolute bottom-0 left-1/2 -translate-x-1/2 flex space-x-3">
             {testimonials.map((_, idx) => (
               <button
+                suppressHydrationWarning
                 key={idx}
                 onClick={() => setActive(idx)}
                 className={cn(

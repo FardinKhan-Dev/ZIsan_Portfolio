@@ -32,7 +32,10 @@ export function Journal() {
             <span className="text-xs font-bold uppercase tracking-[0.3em] text-black/40 mb-4 block">Insights</span>
             <h2 className="text-4xl md:text-5xl font-headline font-bold text-black tracking-tight">Journal & Musings</h2>
           </div>
-          <button className="text-black text-sm font-bold uppercase tracking-widest border-b-2 border-black pb-1 hover:opacity-50 transition-opacity">
+          <button 
+            suppressHydrationWarning
+            className="text-black text-sm font-bold uppercase tracking-widest border-b-2 border-black pb-1 hover:opacity-50 transition-opacity"
+          >
             View All Stories
           </button>
         </div>

@@ -58,6 +58,7 @@ export function Contact() {
                 <div className="space-y-2">
                   <label className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground ml-1">Full Name</label>
                   <input
+                    suppressHydrationWarning
                     type="text"
                     required
                     value={formState.name}
@@ -69,6 +70,7 @@ export function Contact() {
                 <div className="space-y-2">
                   <label className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground ml-1">Email Address</label>
                   <input
+                    suppressHydrationWarning
                     type="email"
                     required
                     value={formState.email}
@@ -80,6 +82,7 @@ export function Contact() {
                 <div className="md:col-span-2 space-y-2">
                   <label className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground ml-1">Your Message</label>
                   <textarea
+                    suppressHydrationWarning
                     required
                     value={formState.message}
                     onChange={e => setFormState({...formState, message: e.target.value})}
@@ -90,6 +93,7 @@ export function Contact() {
                 </div>
                 <div className="md:col-span-2">
                   <button
+                    suppressHydrationWarning
                     type="submit"
                     className="w-full md:w-auto px-12 py-4 bg-black text-white font-bold uppercase tracking-widest rounded-lg flex items-center justify-center space-x-3 hover:scale-105 active:scale-95 transition-all shadow-xl shadow-black/10"
                   >

@@ -13,7 +13,7 @@ export function Hero() {
   const ctaBg = PlaceHolderImages.find(img => img.id === 'cta-bg')
 
   return (
-    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 lg:pb-64 overflow-visible">
+    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 overflow-visible">
       {/* Background Layer */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {heroBg?.imageUrl && (
@@ -108,7 +108,7 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Vision Card: Fixed overlap for mobile */}
+      {/* Vision Card */}
       <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0">
         <div className="container mx-auto">
           <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
@@ -135,7 +135,10 @@ export function Hero() {
               <p className="text-black/60 mb-6 text-xs md:text-sm leading-relaxed">
                 Design is more than choosing colors. It&apos;s about orchestrating atmosphere, lighting, and texture to create emotional resonance.
               </p>
-              <button className="text-black font-bold text-xs md:text-sm border-b-2 border-black pb-1 hover:opacity-50 transition-all">
+              <button 
+                suppressHydrationWarning
+                className="text-black font-bold text-xs md:text-sm border-b-2 border-black pb-1 hover:opacity-50 transition-all"
+              >
                 Learn My Story
               </button>
             </div>

@@ -27,7 +27,10 @@ export function Portfolio() {
               <span className="text-[10px] font-bold uppercase tracking-widest text-black/60">Portfolio 2026</span>
             </div>
           </div>
-          <button className="text-black font-bold flex items-center justify-center gap-2 hover:opacity-70 transition-opacity border border-black/10 px-6 py-2 rounded-full text-xs md:text-sm">
+          <button 
+            suppressHydrationWarning
+            className="text-black font-bold flex items-center justify-center gap-2 hover:opacity-70 transition-opacity border border-black/10 px-6 py-2 rounded-full text-xs md:text-sm"
+          >
             All Projects <ArrowRight size={16} />
           </button>
         </div>
