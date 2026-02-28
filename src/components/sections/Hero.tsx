@@ -21,11 +21,11 @@ export function Hero() {
             src={heroBg.imageUrl}
             alt="Interior Atmosphere"
             fill
-            className="object-cover opacity-20 grayscale"
+            className="object-cover opacity-40 grayscale contrast-125"
             priority
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black/80 to-black" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black" />
       </div>
 
       <div className="container relative z-10 px-6 md:px-8 mx-auto">
