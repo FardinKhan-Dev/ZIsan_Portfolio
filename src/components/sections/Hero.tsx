@@ -103,11 +103,6 @@ export function Hero() {
                   <h3 className="text-white text-2xl md:text-3xl font-headline font-bold tracking-tight">Mirza Zisan</h3>
                 </div>
               </div>
-
-              <div className="absolute -top-6 -right-6 md:-top-10 md:-right-10 w-24 h-24 md:w-40 md:h-40 bg-white text-black rounded-[2rem] flex flex-col items-center justify-center rotate-12 card-shadow z-20 group-hover:rotate-0 transition-transform duration-500">
-                <span className="text-3xl md:text-5xl font-headline font-bold tracking-tighter leading-none mb-1">MZ</span>
-                <span className="text-[6px] md:text-[8px] font-black uppercase tracking-[0.4em]">Designer</span>
-              </div>
             </div>
           </div>
         </div>
