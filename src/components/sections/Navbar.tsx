@@ -1,4 +1,3 @@
-
 "use client"
 
 import { useState, useEffect } from "react"
@@ -18,7 +17,6 @@ export function Navbar() {
   }, [])
 
   const navLinks = [
-    { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
     { name: "Services", href: "#services" },
     { name: "Portfolio", href: "#portfolio" },
@@ -28,41 +26,58 @@ export function Navbar() {
   return (
     <nav
       className={cn(
-        "fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6",
-        isScrolled ? "bg-background/80 backdrop-blur-lg py-4 border-b border-primary/10" : "bg-transparent"
+        "fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6",
+        isScrolled ? "bg-white/80 backdrop-blur-md py-4 border-b border-black/5" : "bg-transparent"
       )}
     >
-      <div className="container mx-auto px-6 flex items-center justify-between">
-        <a href="#home" className="text-2xl font-headline font-bold text-primary italic tracking-wider clickable">
-          MIRZA ZISAN
-        </a>
+      <div className="container mx-auto px-8 flex items-center justify-between">
+        <div className="flex items-center gap-2">
+          <div className="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
+            <span className="text-black font-bold text-lg">M</span>
+          </div>
+          <a href="#home" className={cn("text-xl font-bold tracking-tight", isScrolled ? "text-black" : "text-white")}>
+            Mirza Zisan
+          </a>
+        </div>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-10">
+        <div className="hidden md:flex items-center space-x-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-sm tracking-widest uppercase font-medium hover:text-primary transition-colors clickable"
+              className={cn(
+                "text-sm font-medium hover:opacity-70 transition-opacity",
+                isScrolled ? "text-black/60" : "text-white/80"
+              )}
             >
               {link.name}
             </a>
           ))}
+          <a 
+            href="#contact" 
+            className={cn(
+              "px-6 py-2 rounded-full text-sm font-semibold transition-all",
+              isScrolled ? "bg-black text-white" : "bg-white text-black hover:bg-white/90"
+            )}
+          >
+            Contact
+          </a>
         </div>
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-primary"
+          className={cn("md:hidden", isScrolled ? "text-black" : "text-white")}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
-          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
       {/* Mobile Menu */}
       <div
         className={cn(
-          "fixed inset-0 bg-background z-40 flex flex-col items-center justify-center space-y-8 transition-transform duration-500 md:hidden",
+          "fixed inset-0 bg-white z-40 flex flex-col items-center justify-center space-y-8 transition-transform duration-500 md:hidden",
           mobileMenuOpen ? "translate-x-0" : "translate-x-full"
         )}
       >
@@ -70,12 +85,19 @@ export function Navbar() {
           <a
             key={link.name}
             href={link.href}
-            className="text-2xl font-headline italic text-primary"
+            className="text-2xl font-bold text-black"
             onClick={() => setMobileMenuOpen(false)}
           >
             {link.name}
           </a>
         ))}
+        <a 
+          href="#contact" 
+          className="bg-black text-white px-8 py-3 rounded-full text-lg font-bold"
+          onClick={() => setMobileMenuOpen(false)}
+        >
+          Get in touch
+        </a>
       </div>
     </nav>
   )

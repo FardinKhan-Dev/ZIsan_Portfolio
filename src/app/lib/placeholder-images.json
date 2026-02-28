@@ -1,53 +1,40 @@
-
 {
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Luxury dark interior design living room",
-      "imageUrl": "https://picsum.photos/seed/interior-hero/1920/1080",
-      "imageHint": "luxury interior"
-    },
-    {
-      "id": "profile",
-      "description": "Mirza Zisan portrait",
-      "imageUrl": "https://picsum.photos/seed/designer-portrait/400/400",
-      "imageHint": "professional man"
+      "description": "Professional female designer in a modern office",
+      "imageUrl": "https://picsum.photos/seed/designer-working/1920/1080",
+      "imageHint": "professional designer"
     },
     {
       "id": "project-1",
-      "description": "Modern Living Room",
-      "imageUrl": "https://picsum.photos/seed/living-room/800/600",
-      "imageHint": "modern living"
+      "description": "Minimalist living room",
+      "imageUrl": "https://picsum.photos/seed/interior-1/800/800",
+      "imageHint": "minimalist interior"
     },
     {
       "id": "project-2",
-      "description": "Minimalist Bedroom",
-      "imageUrl": "https://picsum.photos/seed/bedroom/600/800",
-      "imageHint": "minimalist bedroom"
+      "description": "Elegant workspace",
+      "imageUrl": "https://picsum.photos/seed/interior-2/800/800",
+      "imageHint": "modern office"
     },
     {
       "id": "project-3",
-      "description": "Café Interior",
-      "imageUrl": "https://picsum.photos/seed/cafe/800/800",
-      "imageHint": "cafe interior"
+      "description": "Luxury bedroom",
+      "imageUrl": "https://picsum.photos/seed/interior-3/800/800",
+      "imageHint": "luxury bedroom"
     },
     {
       "id": "project-4",
-      "description": "Office Space Redesign",
-      "imageUrl": "https://picsum.photos/seed/office/800/600",
-      "imageHint": "office design"
+      "description": "Modern kitchen",
+      "imageUrl": "https://picsum.photos/seed/interior-4/800/800",
+      "imageHint": "modern kitchen"
     },
     {
       "id": "project-5",
-      "description": "Luxury Kitchen",
-      "imageUrl": "https://picsum.photos/seed/kitchen/600/800",
-      "imageHint": "luxury kitchen"
-    },
-    {
-      "id": "project-6",
-      "description": "Penthouse Concept",
-      "imageUrl": "https://picsum.photos/seed/penthouse/800/1000",
-      "imageHint": "penthouse design"
+      "description": "Boutique cafe design",
+      "imageUrl": "https://picsum.photos/seed/interior-5/800/800",
+      "imageHint": "cafe design"
     }
   ]
 }

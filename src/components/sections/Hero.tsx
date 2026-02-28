@@ -1,96 +1,93 @@
-
 "use client"
 
-import { useEffect, useState } from "react"
 import Image from "next/image"
-import { Facebook, Instagram, Linkedin, MessageCircle, ChevronDown } from "lucide-react"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
+import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 export function Hero() {
-  const [tagline, setTagline] = useState("")
-  const fullTagline = "Transforming Spaces Into Experiences"
-
-  useEffect(() => {
-    let i = 0
-    const interval = setInterval(() => {
-      setTagline(fullTagline.slice(0, i))
-      i++
-      if (i > fullTagline.length) clearInterval(interval)
-    }, 100)
-    return () => clearInterval(interval)
-  }, [])
-
+  useScrollReveal()
   const heroBg = PlaceHolderImages.find(img => img.id === 'hero-bg')
-  const profileImg = PlaceHolderImages.find(img => img.id === 'profile')
 
   return (
-    <section id="home" className="relative h-screen w-full flex items-center justify-center overflow-hidden">
-      {/* Background with parallax-ready setup */}
-      <div className="absolute inset-0 z-0">
+    <section id="home" className="relative min-h-[90vh] bg-black flex flex-col pt-32 pb-60">
+      {/* Background Image */}
+      <div className="absolute top-0 right-0 w-full h-full lg:w-[60%] z-0">
         <Image
           src={heroBg?.imageUrl || ""}
-          alt="Luxury Interior"
+          alt="Professional Interior Design"
           fill
-          className="object-cover opacity-40"
+          className="object-cover opacity-70 grayscale lg:grayscale-0"
           priority
+          data-ai-hint="professional interior"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent hidden lg:block" />
+        <div className="absolute inset-0 bg-black/60 lg:hidden" />
       </div>
 
-      <div className="container relative z-10 px-6 flex flex-col items-center text-center">
-        {/* Profile with gold ring */}
-        <div className="relative mb-8 reveal-up animate-fade-in">
-          <div className="w-32 h-32 md:w-40 md:h-40 rounded-full p-1 border border-primary/30 relative">
-            <div className="absolute inset-0 rounded-full border border-primary animate-pulse glow-ring" />
-            <div className="w-full h-full rounded-full overflow-hidden relative">
-              <Image
-                src={profileImg?.imageUrl || ""}
-                alt="Mirza Zisan"
-                fill
-                className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
-              />
+      <div className="container relative z-10 px-8">
+        <div className="max-w-2xl reveal-up">
+          <h1 className="text-6xl md:text-8xl font-bold text-white mb-8 leading-[0.9] tracking-tighter">
+            Modern <br />Interior <br />Spaces
+          </h1>
+          <button className="bg-white text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-white/90 transition-all">
+            See our works
+          </button>
+        </div>
+      </div>
+
+      {/* Overlapping White Section */}
+      <div className="absolute bottom-0 left-0 w-full translate-y-1/2 z-20">
+        <div className="container px-8">
+          <div className="bg-white rounded-[3rem] p-12 md:p-16 card-shadow grid lg:grid-cols-12 gap-12 items-center">
+            
+            {/* Left: List */}
+            <div className="lg:col-span-3 border-r border-black/5 pr-8 hidden md:block">
+              <span className="text-xs uppercase tracking-widest text-black/40 font-bold block mb-6">Services</span>
+              <ul className="space-y-4">
+                {['Space Planning', '3D Visualization', 'Color Consulting', 'Furniture Selection', 'Commercial Design', 'Project Management'].map((item) => (
+                  <li key={item} className="text-black/80 font-medium flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 bg-black/20 rounded-full" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
+
+            {/* Middle: Feature */}
+            <div className="lg:col-span-4">
+              <span className="text-xs uppercase tracking-widest text-black/40 font-bold block mb-2">Featured</span>
+              <h2 className="text-3xl font-bold text-black mb-4">Luxury Home Redesign</h2>
+              <p className="text-black/60 mb-8 text-sm leading-relaxed">
+                Transforming residential properties into bespoke living experiences that blend functionality with high-end aesthetics.
+              </p>
+              <button className="bg-black text-white px-8 py-3 rounded-full text-sm font-bold hover:opacity-90 transition-all">
+                Learn more
+              </button>
+            </div>
+
+            {/* Right: Dark CTA */}
+            <div className="lg:col-span-5">
+              <div className="bg-black rounded-[2.5rem] p-10 relative overflow-hidden h-full min-h-[250px] flex flex-col justify-center">
+                <Image
+                  src="https://picsum.photos/seed/dark-cta/600/400"
+                  alt="CTA background"
+                  fill
+                  className="object-cover opacity-20 pointer-events-none"
+                />
+                <div className="relative z-10">
+                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-6 leading-tight">
+                    Let&apos;s build your <br />dream space together!
+                  </h3>
+                  <button className="bg-white text-black px-8 py-3 rounded-full text-sm font-bold hover:bg-white/90 transition-all">
+                    Start a project
+                  </button>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <h1 className="text-5xl md:text-8xl lg:text-9xl font-headline font-bold mb-4 tracking-tighter animate-slide-up">
-          <span className="text-gold-gradient">Mirza Zisan</span>
-        </h1>
-
-        <p className="text-lg md:text-2xl font-headline italic mb-2 tracking-wide text-primary h-8">
-          {tagline}
-          <span className="inline-block w-0.5 h-6 bg-primary ml-1 animate-pulse" />
-        </p>
-
-        <p className="text-muted-foreground tracking-[0.3em] uppercase text-xs md:text-sm mb-10 stagger-2 reveal-up">
-          Interior Designer | Multimedia Creative | Kolkata
-        </p>
-
-        {/* Social Icons */}
-        <div className="flex space-x-8 stagger-3 reveal-up">
-          {[
-            { icon: Facebook, href: "#", label: "Facebook" },
-            { icon: Instagram, href: "#", label: "Instagram" },
-            { icon: Linkedin, href: "#", label: "LinkedIn" },
-            { icon: MessageCircle, href: "#", label: "WhatsApp" },
-          ].map((social, idx) => (
-            <a
-              key={idx}
-              href={social.href}
-              className="group p-3 glass-gold rounded-full text-foreground hover:text-primary transition-all duration-300 clickable"
-              aria-label={social.label}
-            >
-              <social.icon size={20} className="group-hover:scale-110 transition-transform" />
-            </a>
-          ))}
-        </div>
       </div>
-
-      {/* Scroll indicator */}
-      <a href="#about" className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center text-primary/60 hover:text-primary transition-colors clickable scroll-indicator-bounce">
-        <span className="text-[10px] uppercase tracking-[0.4em] mb-2 font-medium">Discover</span>
-        <ChevronDown size={24} />
-      </a>
     </section>
   )
 }
