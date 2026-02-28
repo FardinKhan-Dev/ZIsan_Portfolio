@@ -4,68 +4,68 @@
     {
       "id": "hero-bg",
       "description": "Luxury minimalist apartment background for the hero section",
-      "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "luxury minimalist apartment"
+      "imageUrl": "https://images.unsplash.com/photo-1512972972907-6d71529c5e92?q=80&w=1171&auto=format&fit=crop",
+      "imageHint": "luxury interior"
     },
     {
       "id": "designer-photo",
-      "description": "Professional portrait of Mirza Zisan used in the hero and about sections",
-      "imageUrl": "https://picsum.photos/seed/designer-portrait/800/1000",
+      "description": "Professional portrait of Mirza Zisan",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=687&auto=format&fit=crop",
       "imageHint": "professional man portrait"
     },
     {
       "id": "project-1",
-      "description": "Featured interior design project: Modern Minimalist",
-      "imageUrl": "https://picsum.photos/seed/featured-interior/800/1000",
+      "description": "Modern Minimalist living room",
+      "imageUrl": "https://images.unsplash.com/photo-1664711942326-2c3351e215e6?q=80&w=1117&auto=format&fit=crop",
       "imageHint": "minimalist living room"
     },
     {
       "id": "project-2",
       "description": "Elegant workspace project",
-      "imageUrl": "https://picsum.photos/seed/interior-2/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1700809888987-cf2b29ecbd2c?q=80&w=1170&auto=format&fit=crop",
       "imageHint": "modern office"
     },
     {
       "id": "project-3",
       "description": "Luxury bedroom project",
-      "imageUrl": "https://picsum.photos/seed/interior-3/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1644057501622-dfa7dd26dbfb?q=80&w=1081&auto=format&fit=crop",
       "imageHint": "luxury bedroom"
     },
     {
       "id": "project-4",
       "description": "Modern kitchen project",
-      "imageUrl": "https://picsum.photos/seed/interior-4/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1643034738686-d69e7bc047e1?q=80&w=1170&auto=format&fit=crop",
       "imageHint": "modern kitchen"
     },
     {
       "id": "project-5",
       "description": "Boutique cafe design project",
-      "imageUrl": "https://picsum.photos/seed/interior-5/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1712730642507-d4ad0904e997?q=80&w=1170&auto=format&fit=crop",
       "imageHint": "cafe design"
     },
     {
       "id": "cta-bg",
       "description": "Abstract architecture background for the call-to-action card",
-      "imageUrl": "https://picsum.photos/seed/architecture-cta/1200/800",
-      "imageHint": "abstract architecture"
+      "imageUrl": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1000&auto=format&fit=crop",
+      "imageHint": "abstract interior"
     },
     {
       "id": "process-1",
       "description": "Design blueprints and sketches for the process section",
-      "imageUrl": "https://picsum.photos/seed/process-sketches/800/600",
+      "imageUrl": "https://images.unsplash.com/photo-1503387762-592dee58292b?q=80&w=1000&auto=format&fit=crop",
       "imageHint": "design sketches"
     },
     {
       "id": "journal-1",
       "description": "Contemporary furniture article image",
-      "imageUrl": "https://picsum.photos/seed/decor-tips/600/800",
+      "imageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1000&auto=format&fit=crop",
       "imageHint": "contemporary furniture"
     },
     {
       "id": "journal-2",
       "description": "Artistic lighting article image",
-      "imageUrl": "https://picsum.photos/seed/lighting-design/600/800",
-      "imageHint": "artistic lighting"
+      "imageUrl": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=1000&auto=format&fit=crop",
+      "imageHint": "lighting design"
     }
   ]
 }
