@@ -1,3 +1,4 @@
+
 "use client"
 
 import Image from "next/image"
@@ -12,7 +13,7 @@ export function Hero() {
   const ctaBg = PlaceHolderImages.find(img => img.id === 'cta-bg')
 
   return (
-    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 overflow-visible">
+    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 lg:pb-0 overflow-visible">
       {/* Background Layer */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {heroBg?.imageUrl && (
@@ -27,7 +28,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black" />
       </div>
 
-      <div className="container relative z-10 px-6 md:px-8 mx-auto">
+      <div className="container relative z-10 px-6 md:px-8 mx-auto flex-grow flex flex-col justify-center">
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           
           {/* Left: Headline & Scope */}
@@ -70,10 +71,10 @@ export function Hero() {
               </div>
 
               <div className="flex flex-wrap items-center gap-4 md:gap-8 pt-6">
-                <a href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full font-bold text-xs md:text-sm uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl shadow-white/5 flex items-center gap-3 group">
+                <a suppressHydrationWarning href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full font-bold text-xs md:text-sm uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl shadow-white/5 flex items-center gap-3 group">
                   Start Project <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                 </a>
-                <a href="#portfolio" className="text-white/60 hover:text-white transition-colors flex items-center gap-2 text-xs md:text-sm font-bold uppercase tracking-widest">
+                <a suppressHydrationWarning href="#portfolio" className="text-white/60 hover:text-white transition-colors flex items-center gap-2 text-xs md:text-sm font-bold uppercase tracking-widest">
                   View Works <ArrowDown size={16} />
                 </a>
               </div>
@@ -81,8 +82,8 @@ export function Hero() {
           </div>
 
           {/* Right: Portrait */}
-          <div className="lg:col-span-6 relative mt-12 lg:mt-0">
-            <div className="relative w-full aspect-[4/5] max-w-[450px] mx-auto reveal-up stagger-1">
+          <div className="lg:col-span-6 relative mt-12 lg:mt-0 reveal-up stagger-1">
+            <div className="relative w-full aspect-[4/5] max-w-[450px] mx-auto">
               <div className="absolute -inset-4 md:-inset-8 border border-white/5 rounded-[3rem] rotate-6" />
               <div className="absolute inset-2 md:inset-4 border border-white/10 rounded-[2rem] -rotate-3" />
               
@@ -107,8 +108,8 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Vision Card */}
-      <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0">
+      {/* Vision Card - Adjusted mobile positioning to prevent overlap */}
+      <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0 reveal-up stagger-2">
         <div className="container mx-auto">
           <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
             
@@ -157,7 +158,7 @@ export function Hero() {
                   <h3 className="text-lg md:text-xl lg:text-2xl font-headline font-bold text-white mb-6 md:mb-8 leading-tight">
                     Ready to define <br />your new standard?
                   </h3>
-                  <a href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-white/90 active:scale-95 transition-all inline-block">
+                  <a suppressHydrationWarning href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-white/90 active:scale-95 transition-all inline-block">
                     Free Consultation
                   </a>
                 </div>
