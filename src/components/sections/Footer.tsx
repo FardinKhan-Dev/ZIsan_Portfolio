@@ -53,9 +53,9 @@ export function Footer() {
                 <Facebook size={18} />
               </a>
             </div>
-            <a href="mailto:hello@mirzazisan.com" className="group text-2xl md:text-3xl font-bold flex items-center gap-2 hover:opacity-70 transition-opacity">
+            <a href="mailto:hello@mirzazisan.com" className="group text-lg sm:text-2xl md:text-3xl font-bold flex items-center gap-2 hover:opacity-70 transition-opacity break-all">
               hello@mirzazisan.com
-              <ArrowUpRight size={24} className="text-white/20 group-hover:text-white transition-colors" />
+              <ArrowUpRight size={24} className="flex-shrink-0 text-white/20 group-hover:text-white transition-colors" />
             </a>
           </div>
 
