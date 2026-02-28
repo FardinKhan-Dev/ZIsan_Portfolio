@@ -28,9 +28,9 @@ export function Services() {
   ]
 
   return (
-    <section id="services" className="py-24 bg-muted/30">
+    <section id="services" className="py-20 bg-muted/20">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16 reveal-up">
+        <div className="text-center mb-12 reveal-up">
           <h2 className="text-4xl md:text-5xl font-headline mb-4">What I Do</h2>
           <div className="w-24 h-0.5 bg-primary mx-auto" />
         </div>

@@ -13,15 +13,15 @@ export function Hero() {
   const ctaBg = PlaceHolderImages.find(img => img.id === 'cta-bg')
 
   return (
-    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-48 md:pb-64 lg:pb-80 overflow-visible">
-      {/* Background Layer: Deep Atmosphere */}
+    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 lg:pb-64 overflow-visible">
+      {/* Background Layer */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         {heroBg?.imageUrl && (
           <Image
             src={heroBg.imageUrl}
             alt="Interior Atmosphere"
             fill
-            className="object-cover opacity-30 grayscale"
+            className="object-cover opacity-20 grayscale"
             priority
           />
         )}
@@ -38,7 +38,7 @@ export function Hero() {
               <span className="text-white/50 text-[10px] md:text-xs font-bold uppercase tracking-[0.4em]">Est. 2023</span>
             </div>
             
-            <h1 className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-bold text-white mb-8 leading-[0.9] tracking-tighter">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold text-white mb-8 leading-[0.9] tracking-tighter">
               Bespoke <br />Living <br /><span className="text-white/20">Aesthetics</span>
             </h1>
 
@@ -81,15 +81,13 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Right: Unique Designer Portrait Composition */}
+          {/* Right: Portrait */}
           <div className="lg:col-span-6 relative mt-12 lg:mt-0">
             <div className="relative w-full aspect-[4/5] max-w-[450px] mx-auto reveal-up stagger-1">
-              {/* Layered Decorative Elements */}
-              <div className="absolute -inset-4 md:-inset-8 border border-white/5 rounded-[3rem] md:rounded-[4rem] rotate-6" />
-              <div className="absolute inset-2 md:inset-4 border border-white/10 rounded-[2rem] md:rounded-[3rem] -rotate-3" />
+              <div className="absolute -inset-4 md:-inset-8 border border-white/5 rounded-[3rem] rotate-6" />
+              <div className="absolute inset-2 md:inset-4 border border-white/10 rounded-[2rem] -rotate-3" />
               
-              {/* Main Designer Image */}
-              <div className="relative h-full w-full rounded-[2rem] md:rounded-[2.5rem] overflow-hidden rotate-2 transition-transform duration-700 hover:rotate-0 group">
+              <div className="relative h-full w-full rounded-[2rem] overflow-hidden rotate-2 transition-transform duration-700 hover:rotate-0 group">
                 {designerImg?.imageUrl && (
                   <Image
                     src={designerImg.imageUrl}
@@ -100,31 +98,26 @@ export function Hero() {
                   />
                 )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
-                
-                {/* Text overlay on image */}
                 <div className="absolute bottom-6 left-6 md:bottom-10 md:left-10">
                   <span className="text-white/40 text-[8px] md:text-[10px] font-bold uppercase tracking-[0.3em] block mb-1 md:mb-2">Lead Interior Architect</span>
-                  <h3 className="text-white text-2xl md:text-3xl font-bold tracking-tight">Mirza Zisan</h3>
+                  <h3 className="text-white text-2xl md:text-3xl font-headline font-bold tracking-tight">Mirza Zisan</h3>
                 </div>
               </div>
 
-              {/* Unique Floating Identity Element */}
-              <div className="absolute -top-6 -right-6 md:-top-10 md:-right-10 w-24 h-24 md:w-40 md:h-40 bg-white text-black rounded-[2rem] md:rounded-[3rem] flex flex-col items-center justify-center rotate-12 card-shadow z-20 group-hover:rotate-0 transition-transform duration-500">
-                <span className="text-3xl md:text-5xl font-bold tracking-tighter leading-none mb-1">MZ</span>
+              <div className="absolute -top-6 -right-6 md:-top-10 md:-right-10 w-24 h-24 md:w-40 md:h-40 bg-white text-black rounded-[2rem] flex flex-col items-center justify-center rotate-12 card-shadow z-20 group-hover:rotate-0 transition-transform duration-500">
+                <span className="text-3xl md:text-5xl font-headline font-bold tracking-tighter leading-none mb-1">MZ</span>
                 <span className="text-[6px] md:text-[8px] font-black uppercase tracking-[0.4em]">Designer</span>
               </div>
             </div>
           </div>
-
         </div>
       </div>
 
-      {/* Overlapping Bottom Section: Philosophy & Vision */}
-      <div className="absolute bottom-0 left-0 w-full translate-y-1/2 z-20 px-4 md:px-6">
+      {/* Vision Card: Fixed overlap for mobile */}
+      <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0">
         <div className="container mx-auto">
           <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
             
-            {/* Left: Summary steps (Hidden on small screens) */}
             <div className="lg:col-span-3 lg:border-r border-black/5 lg:pr-8 hidden lg:block">
               <span className="text-xs uppercase tracking-widest text-black/40 font-bold block mb-8">Design Manifesto</span>
               <div className="space-y-6">
@@ -141,11 +134,10 @@ export function Hero() {
               </div>
             </div>
 
-            {/* Middle: Philosophy */}
             <div className="lg:col-span-4">
-              <span className="text-[10px] md:text-xs uppercase tracking-widest text-black/40 font-bold block mb-3 md:mb-4">The Vision</span>
-              <h2 className="text-2xl md:text-3xl font-bold text-black mb-4 md:mb-6 leading-tight">Crafting Identity <br />Through Space.</h2>
-              <p className="text-black/60 mb-6 md:mb-8 text-xs md:text-sm leading-relaxed">
+              <span className="text-[10px] md:text-xs uppercase tracking-widest text-black/40 font-bold block mb-3">The Vision</span>
+              <h2 className="text-2xl md:text-4xl font-headline font-bold text-black mb-4 leading-tight">Crafting Identity <br />Through Space.</h2>
+              <p className="text-black/60 mb-6 text-xs md:text-sm leading-relaxed">
                 Design is more than choosing colors. It&apos;s about orchestrating atmosphere, lighting, and texture to create emotional resonance.
               </p>
               <button className="text-black font-bold text-xs md:text-sm border-b-2 border-black pb-1 hover:opacity-50 transition-all">
@@ -153,9 +145,8 @@ export function Hero() {
               </button>
             </div>
 
-            {/* Right: Dark CTA Overlay */}
             <div className="lg:col-span-5 h-full">
-              <div className="bg-black rounded-[2rem] md:rounded-[3rem] p-8 md:p-10 relative overflow-hidden h-full min-h-[200px] md:min-h-[250px] flex flex-col justify-center group">
+              <div className="bg-black rounded-[2rem] md:rounded-[3rem] p-8 md:p-10 relative overflow-hidden h-full min-h-[200px] flex flex-col justify-center group">
                 {ctaBg?.imageUrl && (
                   <Image
                     src={ctaBg.imageUrl}
@@ -166,7 +157,7 @@ export function Hero() {
                   />
                 )}
                 <div className="relative z-10">
-                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white mb-6 md:mb-8 leading-tight">
+                  <h3 className="text-lg md:text-xl lg:text-2xl font-headline font-bold text-white mb-6 md:mb-8 leading-tight">
                     Ready to define <br />your new standard?
                   </h3>
                   <a href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-white/90 active:scale-95 transition-all inline-block">

@@ -26,11 +26,11 @@ export function Process() {
   ]
 
   return (
-    <section id="process" className="py-24 bg-black text-white">
+    <section id="process" className="py-20 bg-black text-white">
       <div className="container px-8">
-        <div className="max-w-4xl mb-20 reveal-up">
+        <div className="max-w-4xl mb-16 reveal-up">
           <span className="text-xs font-bold uppercase tracking-[0.3em] text-white/40 mb-4 block">How we work</span>
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">
+          <h2 className="text-4xl md:text-6xl font-headline font-bold tracking-tighter leading-tight">
             A seamless journey from <br />concept to completion.
           </h2>
         </div>
@@ -38,7 +38,7 @@ export function Process() {
         <div className="grid md:grid-cols-3 gap-12">
           {steps.map((step, idx) => (
             <div key={idx} className={`reveal-up stagger-${idx + 1} group`}>
-              <div className="text-6xl font-bold text-white/10 mb-6 group-hover:text-white/20 transition-colors duration-500">
+              <div className="text-6xl font-headline font-bold text-white/10 mb-6 group-hover:text-white/20 transition-colors duration-500">
                 {step.number}
               </div>
               <h3 className="text-xl font-bold mb-4 flex items-center gap-3">
