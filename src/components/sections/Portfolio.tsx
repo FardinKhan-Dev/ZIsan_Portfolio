@@ -18,7 +18,7 @@ export function Portfolio() {
   ]
 
   return (
-    <section id="portfolio" className="pt-48 md:pt-64 lg:pt-80 pb-24 md:pb-32 bg-white">
+    <section id="portfolio" className="pt-64 md:pt-80 lg:pt-96 pb-24 md:pb-32 bg-white relative z-10">
       <div className="container px-6 md:px-8 mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 md:mb-16 gap-6 md:gap-8">
           <div className="reveal-up">

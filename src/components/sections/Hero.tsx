@@ -13,9 +13,9 @@ export function Hero() {
   const ctaBg = PlaceHolderImages.find(img => img.id === 'cta-bg')
 
   return (
-    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-32 md:pb-48 lg:pb-64 overflow-hidden">
+    <section id="home" className="relative min-h-screen bg-black flex flex-col pt-24 pb-48 md:pb-64 lg:pb-80 overflow-visible">
       {/* Background Layer: Deep Atmosphere */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 z-0 overflow-hidden">
         {heroBg?.imageUrl && (
           <Image
             src={heroBg.imageUrl}
@@ -83,7 +83,7 @@ export function Hero() {
 
           {/* Right: Unique Designer Portrait Composition */}
           <div className="lg:col-span-6 relative mt-12 lg:mt-0">
-            <div className="relative w-full aspect-[4/5] max-w-[500px] mx-auto reveal-up stagger-1">
+            <div className="relative w-full aspect-[4/5] max-w-[450px] mx-auto reveal-up stagger-1">
               {/* Layered Decorative Elements */}
               <div className="absolute -inset-4 md:-inset-8 border border-white/5 rounded-[3rem] md:rounded-[4rem] rotate-6" />
               <div className="absolute inset-2 md:inset-4 border border-white/10 rounded-[2rem] md:rounded-[3rem] -rotate-3" />
@@ -109,9 +109,9 @@ export function Hero() {
               </div>
 
               {/* Unique Floating Identity Element */}
-              <div className="absolute -top-6 -right-6 md:-top-10 md:-right-10 w-32 h-32 md:w-48 md:h-48 bg-white text-black rounded-[2.5rem] md:rounded-[3rem] flex flex-col items-center justify-center rotate-12 card-shadow z-20 group-hover:rotate-0 transition-transform duration-500">
-                <span className="text-4xl md:text-5xl font-bold tracking-tighter leading-none mb-1">MZ</span>
-                <span className="text-[7px] md:text-[8px] font-black uppercase tracking-[0.4em]">Designer</span>
+              <div className="absolute -top-6 -right-6 md:-top-10 md:-right-10 w-24 h-24 md:w-40 md:h-40 bg-white text-black rounded-[2rem] md:rounded-[3rem] flex flex-col items-center justify-center rotate-12 card-shadow z-20 group-hover:rotate-0 transition-transform duration-500">
+                <span className="text-3xl md:text-5xl font-bold tracking-tighter leading-none mb-1">MZ</span>
+                <span className="text-[6px] md:text-[8px] font-black uppercase tracking-[0.4em]">Designer</span>
               </div>
             </div>
           </div>
@@ -120,11 +120,11 @@ export function Hero() {
       </div>
 
       {/* Overlapping Bottom Section: Philosophy & Vision */}
-      <div className="absolute bottom-0 left-0 w-full translate-y-1/2 z-20 px-6">
+      <div className="absolute bottom-0 left-0 w-full translate-y-1/2 z-20 px-4 md:px-6">
         <div className="container mx-auto">
-          <div className="bg-white rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
+          <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
             
-            {/* Left: Summary steps (Hidden on mobile) */}
+            {/* Left: Summary steps (Hidden on small screens) */}
             <div className="lg:col-span-3 lg:border-r border-black/5 lg:pr-8 hidden lg:block">
               <span className="text-xs uppercase tracking-widest text-black/40 font-bold block mb-8">Design Manifesto</span>
               <div className="space-y-6">
@@ -155,7 +155,7 @@ export function Hero() {
 
             {/* Right: Dark CTA Overlay */}
             <div className="lg:col-span-5 h-full">
-              <div className="bg-black rounded-[2rem] md:rounded-[3.5rem] p-8 md:p-12 relative overflow-hidden h-full min-h-[220px] md:min-h-[300px] flex flex-col justify-center group">
+              <div className="bg-black rounded-[2rem] md:rounded-[3rem] p-8 md:p-10 relative overflow-hidden h-full min-h-[200px] md:min-h-[250px] flex flex-col justify-center group">
                 {ctaBg?.imageUrl && (
                   <Image
                     src={ctaBg.imageUrl}
@@ -166,7 +166,7 @@ export function Hero() {
                   />
                 )}
                 <div className="relative z-10">
-                  <h3 className="text-xl md:text-2xl lg:text-3xl font-bold text-white mb-6 md:mb-8 leading-tight">
+                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white mb-6 md:mb-8 leading-tight">
                     Ready to define <br />your new standard?
                   </h3>
                   <a href="#contact" className="bg-white text-black px-8 md:px-10 py-4 md:py-5 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-white/90 active:scale-95 transition-all inline-block">
