@@ -108,10 +108,10 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Vision Card - Adjusted mobile positioning to prevent overlap */}
+      {/* Vision Card - "Floating" effect with overlap */}
       <div className="relative lg:absolute lg:bottom-0 lg:left-0 w-full lg:translate-y-1/2 z-20 px-4 md:px-6 mt-16 lg:mt-0 reveal-up stagger-2">
         <div className="container mx-auto">
-          <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
+          <div className="bg-white rounded-[2rem] md:rounded-[4rem] p-8 md:p-12 lg:p-16 card-shadow grid lg:grid-cols-12 gap-8 md:gap-12 items-center border border-black/5">
             
             <div className="lg:col-span-3 lg:border-r border-black/5 lg:pr-8 hidden lg:block">
               <span className="text-xs uppercase tracking-widest text-black/40 font-bold block mb-8">Design Manifesto</span>
